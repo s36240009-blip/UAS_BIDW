@@ -1,0 +1,4 @@
+Supplier_Key,Supplier_ID,Supplier_Name,Supplier_Address,Location_Key
+1,SUP-001,PT Sumber Pangan Makmur,"Kawasan Industri Contoh Blok A-5, Tangerang",5
+2,SUP-002,PT Tirta Niaga Sejahtera,"Jl. Contoh Industri No. 33, Semarang",6
+3,SUP-003,PT Karya Distribusi Utama,"Jl. Contoh Raya Gresik No. 12, Gresik",7

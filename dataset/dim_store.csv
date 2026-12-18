@@ -1,0 +1,5 @@
+Store_Key,Store_ID,Store_Name,Store_Address,Location_Key
+1,STR-001,Toko Nusantara Kebayoran,"Jl. Contoh Raya No. 10, Kebayoran Baru, Jakarta Selatan",1
+2,STR-002,Toko Nusantara Dago,"Jl. Contoh Dago No. 25, Coblong, Bandung",2
+3,STR-003,Toko Nusantara Tunjungan,"Jl. Contoh Tunjungan No. 7, Genteng, Surabaya",3
+4,STR-004,Toko Nusantara Dinoyo,"Jl. Contoh Dinoyo No. 18, Lowokwaru, Malang",4
